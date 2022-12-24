@@ -17,5 +17,8 @@ Don't user DLQ when
 - you don't want to break the exact order of messages in FIFO queue.
 
 
-# poison-pill message
+# Poison-pill message
 messages that can be received but can't be processed
+
+# Visibility timeout
+The visibility timeout begins when a message-queue returns a message. If the consumer fails to process and delete the message before the visibility timeout expires, the message becomes visible to other consumers. If a message must be received only once, your consumer must delete it within the duration of the visibility timeout.
