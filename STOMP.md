@@ -2,3 +2,11 @@
 
 - authentication is done once per connection, rather than once per request. 
   - This boosts production and consumption efficiency
+
+
+## Frames
+
+### RECEIPT
+An acknowledgment that the corresponding client frame has been received by the server (without process completion guaranteed)
+- Since STOMP is stream based, the receipt is also a cumulative acknowledgment that all the previous frames have been received by the server. 
+- However, these previous frames may not yet be fully processed. If the client disconnects, previously received frames should continue to get processed by the server.
