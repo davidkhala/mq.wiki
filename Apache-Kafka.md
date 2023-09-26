@@ -1,6 +1,9 @@
-# Confluent
+# Vendors
+## Confluent
 [ksqlDB](https://ksqldb.io/) is well worth checking out for developers looking to build streaming applications while taking advantage of their familiarity with relational databases.
-
+## [strimzi](https://strimzi.io/)
+Strimzi provides a way to run an Apache Kafka cluster on Kubernetes in various deployment configurations.
+## bitnami
 
 # Kafka broker
 A Kafka broker is a server in the cluster this will receive and send the data. aka as node
