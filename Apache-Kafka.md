@@ -4,7 +4,7 @@
 ## [strimzi](https://strimzi.io/)
 Strimzi provides a way to run an Apache Kafka cluster on Kubernetes in various deployment configurations.
 ## bitnami
-
+- https://github.com/bitnami/charts/tree/main/bitnami/kafka
 # Kafka broker
 A Kafka broker is a server in the cluster this will receive and send the data. aka as node
 - A Kafka cluster is a group of multiple Kafka brokers.
