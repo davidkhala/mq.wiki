@@ -2,7 +2,7 @@
 [ksqlDB](https://ksqldb.io/) is well worth checking out for developers looking to build streaming applications while taking advantage of their familiarity with relational databases.
 
 
-## Kafka brokers
+# Kafka broker
 A Kafka broker is a server in the cluster this will receive and send the data. aka as node
 - A Kafka cluster is a group of multiple Kafka brokers.
 - Each Kafka broker is identified with an ID (integer).
