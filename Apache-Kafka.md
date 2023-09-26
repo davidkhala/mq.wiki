@@ -1,19 +1,12 @@
-- [ksqlDB](https://ksqldb.io/) is well worth checking out for developers looking to build streaming applications while taking advantage of their familiarity with relational databases.
-- Oracle Database 19c introduces Kafka application compatibility with Oracle database, powered by TEQ 
+# Confluent
+
+## [ksqlDB](https://ksqldb.io/) is well worth checking out for developers looking to build streaming applications while taking advantage of their familiarity with relational databases.
 
 
-## [Configuring Transactional Event Queues (TEQ) in Oracle Database](https://docs.oracle.com/en/database/oracle/oracle-database/21/adque/Kafka_cient_interface_TEQ.html#GUID-450E3352-08B7-4471-AA87-168B47782078)
-- Create a database user.
-- Grant the following user privileges.
-    - `grant connect, resource to user.`
-    - `grant execute on dbms_aq to user.`
-    - `grant execute on dbms_aqadm to user.`
-    - `grant execute on dbms_aqin to user.`
-    - `grant execute on dbms_aqjms to user.`
-    - `grant select_catalog_role to user.`
-- Set the correct database configuration parameter to use TEQ.
-    - `set streams_pool_size=400M`
-- Set LOCAL_LISTENER database parameter
-    - set LOCAL_LISTENER= (ADDRESS=(PROTOCOL=TCP)(HOST=<HOST NAME/ IP> )(PORT=<PORT NUMBER>))
-
-
+## Kafka brokers
+A Kafka broker is a server in the cluster this will receive and send the data. aka as node
+- A Kafka cluster is a group of multiple Kafka brokers.
+- Each Kafka broker is identified with an ID (integer).
+- All the topic partitions data is Distributed across all brokers(load balanced). Each broker will have certain topic partitions.
+- After connecting to any broker (bootstrap broker) you can have connectivity to the entire cluster.
+- A good number to get started is 3 brokers. You can create any number of brokers you want no limit to that.
