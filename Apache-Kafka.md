@@ -1,3 +1,6 @@
+# No animal, please.
+![image](https://github.com/davidkhala/mq/assets/7227589/4d66ebc0-87ce-40ca-9c11-e5a8a2c5c79f)
+
 # Vendors
 ## Confluent
 [ksqlDB](https://ksqldb.io/) is well worth checking out for developers looking to build streaming applications while taking advantage of their familiarity with relational databases.
