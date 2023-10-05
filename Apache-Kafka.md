@@ -8,8 +8,9 @@
 Strimzi provides a way to run an Apache Kafka cluster on Kubernetes in various deployment configurations.
 ## bitnami
 - https://github.com/bitnami/charts/tree/main/bitnami/kafka
-# Kafka Connect
+# [Kafka Connect](https://kafka.apache.org/documentation/#connect)
 
+## Sink
 Provided by 
 - Aiven OpenSource: https://github.com/Aiven-Open/gcs-connector-for-apache-kafka
 # Kafka broker
