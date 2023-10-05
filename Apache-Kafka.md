@@ -13,6 +13,7 @@ Strimzi provides a way to run an Apache Kafka cluster on Kubernetes in various d
 ## Sink
 Provided by 
 - Aiven OpenSource: https://github.com/Aiven-Open/gcs-connector-for-apache-kafka
+- Confluent: https://docs.confluent.io/kafka-connectors/gcs-sink/current/overview.html#:~:text=The%20Kafka%20Connect%20Google%20Cloud,the%20GCS%20objects%20it%20produces.
 # Kafka broker
 A Kafka broker is a server in the cluster this will receive and send the data. aka as node
 - A Kafka cluster is a group of multiple Kafka brokers.
