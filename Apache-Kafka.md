@@ -8,6 +8,10 @@
 Strimzi provides a way to run an Apache Kafka cluster on Kubernetes in various deployment configurations.
 ## bitnami
 - https://github.com/bitnami/charts/tree/main/bitnami/kafka
+
+## [provectus](https://github.com/provectus)
+[kafka-ui](https://github.com/provectus/kafka-ui)
+
 # [Kafka Connect](https://kafka.apache.org/documentation/#connect)
 
 ## Sink
