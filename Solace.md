@@ -5,11 +5,15 @@ Characteristics
 - **ACK optional**: Don't require acknowledgment of receipt by subscribing clients.
 - Aren't spooled on the message bus for consuming clients.
 - **Disposable**: Aren't retained for a client when it's not connected to an event broker. Can be discarded when congestion or system failures are encountered.
+
 Use cases
 - Extremely high message rates and extremely low latency are required.
 - **not guaranteed**: Consuming clients can tolerate message loss in the event of network congestion.
+  - when: A client disconnects from an event broker while messages are being published.
+  - when: A client fails to consume messages at the published rate and egress message buffer overflow results.
 - **In-memory**:Messages don't need to be persisted for later delivery to slow or offline consumers.
 - Messages must be efficiently published to a **large number of clients** with matching subscriptions.
+
 
 # Connect
 ## Source Connector
