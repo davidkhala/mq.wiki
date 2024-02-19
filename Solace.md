@@ -14,6 +14,9 @@ Use cases
 - **In-memory**:Messages don't need to be persisted for later delivery to slow or offline consumers.
 - Messages must be efficiently published to a **large number of clients** with matching subscriptions.
 
+# Shared subscription
+![image](https://github.com/davidkhala/mq/assets/7227589/f350071a-9dc0-4db4-b172-cf51a9030623)
+`$share` (mqtt format) or `#share` (solace format) in prefix indicates a Shared subscription
 
 # Connect
 ## Source Connector
