@@ -1,3 +1,11 @@
+# Message type
+## direct messages
+Characteristics 
+- **Ordered**: Delivered to subscribing clients in the order in which publishers publish them.
+- **ACK optional**: Don't require acknowledgment of receipt by subscribing clients.
+- Aren't spooled on the message bus for consuming clients.
+- **Disposable**: Aren't retained for a client when it's not connected to an event broker. Can be discarded when congestion or system failures are encountered.
+
 # Connect
 ## Source Connector
 ## Sink Connector
