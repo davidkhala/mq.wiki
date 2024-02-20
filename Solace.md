@@ -19,9 +19,6 @@ Use cases
 Message eliding allows client applications to receive only the most current Direct messages published to topics that they subscribe to, at a rate they can manage, rather than queue up all messages.
 - Cannot be applied on messages published by MQTT
 
-
-
-
 Implement
 - Published message must be flagged as eligible for message eliding
 - Consuming Client is assigned a client profile that has eliding enabled, and has an eliding delay。 
@@ -47,6 +44,14 @@ with queue access type = "Non-Exclusive"
 
 load balanced mode, round-rogin distributing message to multiple active consumers
 - the name might confuse you with multi-active db pattern, but not
+
+### Non-Durable (Temporary) Queue
+Not created by admin, but client application in a dynamic fashion, aka consumer
+- The lifespan is controlled by the consumer
+- It can have only 1 consumer, the creator consumer
+- With app defined name or an automatically generated name
+
+
 # Connect
 ## Source Connector
 ## Sink Connector
