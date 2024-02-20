@@ -11,8 +11,19 @@ Use cases
 - **not guaranteed**: Consuming clients can tolerate message loss in the event of network congestion.
   - when: A client disconnects from an event broker while messages are being published.
   - when: A client fails to consume messages at the published rate and egress message buffer overflow results.
+  - by Message Eliding
 - **In-memory**:Messages don't need to be persisted for later delivery to slow or offline consumers.
 - Messages must be efficiently published to a **large number of clients** with matching subscriptions.
+
+### Message Eliding(delete) in Direct message 
+Message eliding allows client applications to receive only the most current Direct messages published to topics that they subscribe to, at a rate they can manage, rather than queue up all messages.
+- delay interval time = 0: Any queued messages can be elided to provide only the most recent message for each topic
+- delay interval time = 200ms: A client application wants to receive at most five messages per second per topic.
+- Cannot be applied on messages published by MQTT
+
+Implement
+- Published message must be flagged as eligible for message eliding
+
 
 # Shared subscription
 
