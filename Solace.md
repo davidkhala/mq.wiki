@@ -63,3 +63,7 @@ created by admin
 - [To Apache Spark](https://solace.com/connectors/apache-spark-connector/)
 - [To Apache Spark Streaming](https://solace.com/connectors/spark-streaming-publisher/)
   - TODO: Spark Streaming deprecates, consider Spark Structured Streaming
+
+# Quiz
+![image](https://github.com/davidkhala/mq/assets/7227589/1979b392-1ee9-4027-85c8-cbdabfe58877)
+
