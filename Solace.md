@@ -46,11 +46,14 @@ load balanced mode, round-rogin distributing message to multiple active consumer
 - the name might confuse you with multi-active db pattern, but not
 
 ### Non-Durable (Temporary) Queue
-Not created by admin, but client application in a dynamic fashion, aka consumer
-- The lifespan is controlled by the consumer
+The lifespan is controlled by the consumer. The queue can be dynamically provisioned by consumer application only
 - It can have only 1 consumer, the creator consumer
 - With app defined name or an automatically generated name
+- Must have permission
 
+### Durable Queue
+created by admin
+- properties cannot be modified by client apps
 
 # Connect
 ## Source Connector
