@@ -3,7 +3,7 @@
 Characteristics 
 - **Ordered**: Delivered to subscribing clients in the order in which publishers publish them.
 - **ACK optional**: Don't require acknowledgment of receipt by subscribing clients.
-- Aren't spooled on the message bus for consuming clients.
+- **transient**: Aren't spooled on the message bus for consuming clients.
 - **Disposable**: Aren't retained for a client when it's not connected to an event broker. Can be discarded when congestion or system failures are encountered.
 
 Use cases
@@ -31,9 +31,14 @@ Implement
 Sample workflow
 ![image](https://github.com/davidkhala/mq/assets/7227589/f7dbad5d-b0ce-41a0-9af5-902dd16fb5db)
 
-# Shared subscription
+### Shared subscription
 
 `$share` (mqtt format) or `#share` (solace format) in prefix indicates a Shared subscription
+
+## Guaranteed Messaging
+Characteristics
+- **Ordered**: messages are delivered in the order they were published.
+- **Spooled**?: It keeps messages that are tagged as persistent or non-persistent (rather than Direct) across event broker restarts by spooling them to persistent storage. 
 
 # Connect
 ## Source Connector
