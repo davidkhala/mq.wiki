@@ -40,9 +40,13 @@ Characteristics
 - **Ordered**: messages are delivered in the order they were published.
 - **Spooled**?: It keeps messages that are tagged as persistent or non-persistent (rather than Direct) across event broker restarts by spooling them to persistent storage. 
 ### Active/standby consumers
-### Competing consumers
-load balanced mode (the name might confuse you with multi-active db pattern, but not)
+with queue access type = "Exclusive" 
 
+### Competing consumers
+with queue access type = "Non-Exclusive"
+
+load balanced mode, round-rogin distributing message to multiple active consumers
+- the name might confuse you with multi-active db pattern, but not
 # Connect
 ## Source Connector
 ## Sink Connector
