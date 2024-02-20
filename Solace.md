@@ -17,13 +17,19 @@ Use cases
 
 ### Message Eliding(delete) in Direct message 
 Message eliding allows client applications to receive only the most current Direct messages published to topics that they subscribe to, at a rate they can manage, rather than queue up all messages.
-- delay interval time = 0: Any queued messages can be elided to provide only the most recent message for each topic
-- delay interval time = 200ms: A client application wants to receive at most five messages per second per topic.
 - Cannot be applied on messages published by MQTT
+
+
+
 
 Implement
 - Published message must be flagged as eligible for message eliding
+- Consuming Client is assigned a client profile that has eliding enabled, and has an eliding delay。 
+  - delay interval time = 0: Any queued messages can be elided to provide only the most recent message for each topic
+  - delay interval time = 200ms: A client application wants to receive at most five messages per second per topic.
 
+Sample workflow
+![image](https://github.com/davidkhala/mq/assets/7227589/f7dbad5d-b0ce-41a0-9af5-902dd16fb5db)
 
 # Shared subscription
 
