@@ -66,4 +66,6 @@ created by admin
 
 # Quiz
 ![image](https://github.com/davidkhala/mq/assets/7227589/1979b392-1ee9-4027-85c8-cbdabfe58877)
+![image](https://github.com/davidkhala/mq/assets/7227589/1521ebae-f70f-4819-b292-9c662c66acb5)
+
 
