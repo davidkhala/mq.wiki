@@ -2,6 +2,9 @@ Welcome to the MQ wiki!
 
 [Concept: Event Driven](https://github.com/davidkhala/As-Architect/blob/main/concepts/tech/event-driven.md)
 
+# Performance Compare
+![](https://img-blog.csdnimg.cn/20200419090108419.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L2thaWppeGlu,size_16,color_FFFFFF,t_70)
+
 # External link
 - [AWS SQS](https://github.com/davidkhala/aws-collections/wiki/SQS,-SNS,-Kinesis#sqs)
 - [OCI Queue](https://github.com/davidkhala/oci-collection/wiki/OCI-Queue)
