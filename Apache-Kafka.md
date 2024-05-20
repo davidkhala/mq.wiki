@@ -1,3 +1,5 @@
+an open-source stream-processing software platform developed by LinkedIn and donated to the Apache Software Foundation
+- written in Scala and Java
 # No animal, please.
 ![image](https://github.com/davidkhala/mq/assets/7227589/4d66ebc0-87ce-40ca-9c11-e5a8a2c5c79f)
 
