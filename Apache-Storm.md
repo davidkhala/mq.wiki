@@ -12,6 +12,10 @@ Released in 2014
 - HBase
 - HDFS
 
+# Trident
+Trident adds complexity to a Storm topology, lowers performance and generates state
+- It provides `exactly once` processing semantics than default `at least once` in Apache Storm
+
 # Vendors
 AWS: Amazon Kinesis Data Analytics for Java Applications
 - It Supports running your Apache Storm applications in a fully-managed environment.
@@ -25,10 +29,12 @@ GCP: Google Cloud Dataproc
   - You must implement state management yourself
   - No built-in mechanism for managing resources
 
-## Migrate out towards
-https://hackernoon.com/a-detailed-guide-to-using-apache-storm-8kd53vik
-- Apache Nifi
-- Apache Flink
+# [Deprecate in Cloudera](https://blog.cloudera.com/replace-and-boost-your-apache-storm-topologies-with-apache-nifi-flows/)
+- Deprecated in the Cloudera Data Platform in favor of Apache Flink
+- Apache Nifi as alternative for
+  - Simpler event processing solution
+  - no-code: drag-and-drop than coding in Java
+  - part of Cloudera Flow Management 
 
 
 
