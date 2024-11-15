@@ -12,8 +12,9 @@ Released in 2014
 - HBase
 - HDFS
 
-# Trident
-Trident adds complexity to a Storm topology, lowers performance and generates state
+# [Trident](https://storm.apache.org/releases/current/Trident-tutorial.html)
+A high-level abstraction on top of Apache Storm
+- It adds complexity to a Storm topology, lowers performance and generates state
 - It provides `exactly once` processing semantics than default `at least once` in Apache Storm
 
 # Vendors
