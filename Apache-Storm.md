@@ -24,3 +24,11 @@ GCP: Google Cloud Dataproc
 - Complexity of Bring your own implement
   - You must implement state management yourself
   - No built-in mechanism for managing resources
+
+## Migrate out towards
+https://hackernoon.com/a-detailed-guide-to-using-apache-storm-8kd53vik
+- Apache Nifi
+- Apache Flink
+
+
+
