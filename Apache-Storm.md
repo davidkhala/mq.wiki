@@ -3,7 +3,21 @@ https://nexocode.com/blog/posts/what-is-apache-storm/
 Keywords: real-time data processing
 
 Released in 2014
-- 
+
+## Source
+- Apache Kafka
+- Flume
+## Sink
+- Apache Cassandra
+- HBase
+- HDFS
+
+# Vendors
+AWS: Amazon Kinesis Data Analytics for Java Applications
+- It Supports running your Apache Storm applications in a fully-managed environment.
+
+GCP: Google Cloud Dataproc
+- [BYO] deploy Apache Storm on managed Hadoop or Spark cluster
 
 # Limit
 - It is not designed for batch processing (classic ETL)
