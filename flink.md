@@ -1,3 +1,4 @@
+Data is treated as an unbounded sequence of events.
 # Connect
 
 ## Connectors
