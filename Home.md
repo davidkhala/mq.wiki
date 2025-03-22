@@ -8,8 +8,7 @@ Welcome to the MQ wiki!
 - [OCI Queue](https://github.com/davidkhala/oci-collection/wiki/OCI-Queue)
 - [GCP Pub/Sub](https://github.com/davidkhala/gcp-collections/wiki/Pub-Sub)
 
-Local source
-- [confluent](https://github.com/davidkhala/mq/tree/main/confluent)
+
 
 # Ref
 - [IBM: Message queue vs. …](https://www.ibm.com/cloud/learn/message-queues#toc-message-qu-MSaazifj)
