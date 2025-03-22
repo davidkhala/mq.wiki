@@ -3,10 +3,13 @@ Welcome to the MQ wiki!
 [Concept: Event Driven](https://github.com/davidkhala/As-Architect/blob/main/concepts/tech/event-driven.md)
 
 
-# External link
+# They are also mq
 - [AWS SQS](https://github.com/davidkhala/aws-collections/wiki/SQS,-SNS,-Kinesis#sqs)
 - [OCI Queue](https://github.com/davidkhala/oci-collection/wiki/OCI-Queue)
 - [GCP Pub/Sub](https://github.com/davidkhala/gcp-collections/wiki/Pub-Sub)
+
+Local source
+- [confluent](https://github.com/davidkhala/mq/tree/main/confluent)
 
 # Ref
 - [IBM: Message queue vs. …](https://www.ibm.com/cloud/learn/message-queues#toc-message-qu-MSaazifj)
