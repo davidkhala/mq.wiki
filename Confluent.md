@@ -4,3 +4,6 @@
 # Confluent
 - found in September 23, 2014
 - has filed for an IPO on June 1, 2021,
+
+# Connectors
+<img width="1111" alt="image" src="https://github.com/user-attachments/assets/762a11c7-b9cd-4ec3-aa90-3f8d39853cbf" />
