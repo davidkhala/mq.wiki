@@ -1,4 +1,6 @@
 
+[Confluent Earnings Report 2025](https://investors.confluent.io/static-files/59d8ebcf-6dfc-423c-8dd5-4104faf60a11)
+
 <img width="505" alt="image" src="https://github.com/user-attachments/assets/abc3fa34-e245-4f16-a3a2-375b4e495c59" />
 
 # Confluent
