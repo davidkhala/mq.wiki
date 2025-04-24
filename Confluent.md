@@ -11,3 +11,4 @@
 
 # WarpStream
 [Is Dead](https://www.warpstream.com/blog/warpstream-is-dead-long-live-warpstream)
+- > The WarpStream team, product, and brand will fold into Confluent.
