@@ -4,3 +4,8 @@ Data is treated as an unbounded sequence of events.
 ## Connectors
 - [DataStream connector](https://nightlies.apache.org/flink/flink-docs-master/docs/connectors/datastream/overview/)
 - [Table API (SQL) connector](https://nightlies.apache.org/flink/flink-docs-master/docs/connectors/table/overview/)
+
+
+# Vendor
+
+https://www.ververica.com/
