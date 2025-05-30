@@ -3,6 +3,22 @@ an open-source stream-processing software platform developed by LinkedIn and don
 # No animal, please.
 ![image](https://github.com/davidkhala/mq/assets/7227589/4d66ebc0-87ce-40ca-9c11-e5a8a2c5c79f)
 
+ZK design
+- ZooKeeper负责存储Kafka的metadata，包括
+  - Topic: partition #, replica 
+  - Broker: address, healthy
+  - Consumer group: registration, offset
+- 当有新的Broker加入集群或者某个Broker出现故障时，其他节点可以通过ZooKeeper获取最新的Broker信息，从而进行相应的调整
+- Strict Consistency: ZooKeeper通过观察机制（Watch），确保集群中所有节点看到的元数据是一致的。
+
+KRaft
+
+- Metadata Log
+  - where metadata stored
+  - like Kafka message log, metadata log is persistent and sequential
+- 
+
+
 # Vendors
 ## Confluent
 [ksqlDB](https://ksqldb.io/) is well worth checking out for developers looking to build streaming applications while taking advantage of their familiarity with relational databases.
