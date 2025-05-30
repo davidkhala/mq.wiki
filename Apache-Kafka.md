@@ -16,7 +16,8 @@ KRaft
 - Metadata Log
   - where metadata stored
   - like Kafka message log, metadata log is persistent and sequential
-- 
+- Offset get stored in Kafka directly
+- Consumer group 协调仍然由Controller node管理，但change on metadata通过Raft协议同步
 
 
 # Vendors
