@@ -29,6 +29,20 @@ A fluent, functional Java API (as Library) to handle complex operations like
 - joining a stream
 - Turn compacted topic into a table
 
+# [Kafka Connect](https://kafka.apache.org/documentation/#connect)
+
+## Sink
+Provided by 
+- Aiven OpenSource: https://github.com/Aiven-Open/gcs-connector-for-apache-kafka
+- Confluent: https://docs.confluent.io/kafka-connectors/gcs-sink/current/overview.html
+# Kafka broker
+A Kafka broker is a server in the cluster this will receive and send the data. aka as node
+- A Kafka cluster is a group of multiple Kafka brokers.
+- Each Kafka broker is identified with an ID (integer).
+- All the topic partitions data is Distributed across all brokers(load balanced). Each broker will have certain topic partitions.
+- After connecting to any broker (bootstrap broker) you can have connectivity to the entire cluster.
+- A good number to get started is 3 brokers. You can create any number of brokers you want no limit to that.
+
 # Vendors
 ## Confluent
 [ksqlDB](https://ksqldb.io/) is well worth checking out for developers looking to build streaming applications while taking advantage of their familiarity with relational databases.
@@ -50,20 +64,3 @@ Strimzi provides a way to run an Apache Kafka cluster on Kubernetes in various d
 - Transactional Event Queues in Oracle Database
 ## AWS
 - Amazon Managed Streaming for Apache Kafka (MSK)
-
-
-
-
-# [Kafka Connect](https://kafka.apache.org/documentation/#connect)
-
-## Sink
-Provided by 
-- Aiven OpenSource: https://github.com/Aiven-Open/gcs-connector-for-apache-kafka
-- Confluent: https://docs.confluent.io/kafka-connectors/gcs-sink/current/overview.html
-# Kafka broker
-A Kafka broker is a server in the cluster this will receive and send the data. aka as node
-- A Kafka cluster is a group of multiple Kafka brokers.
-- Each Kafka broker is identified with an ID (integer).
-- All the topic partitions data is Distributed across all brokers(load balanced). Each broker will have certain topic partitions.
-- After connecting to any broker (bootstrap broker) you can have connectivity to the entire cluster.
-- A good number to get started is 3 brokers. You can create any number of brokers you want no limit to that.
