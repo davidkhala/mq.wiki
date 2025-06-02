@@ -22,6 +22,12 @@ KRaft
 - Offset get stored in Kafka directly
 - Consumer group 协调仍然由Controller node管理，但change on metadata通过Raft协议同步
 
+# Kafka Streams
+![image](https://github.com/user-attachments/assets/5d74cf16-1833-4a88-9f9a-70a45d991c1b)
+A fluent, functional Java API (as Library) to handle complex operations like 
+- grouping a stream by a key
+- joining a stream
+- Turn compacted topic into a table
 
 # Vendors
 ## Confluent
