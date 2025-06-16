@@ -2,7 +2,9 @@ an open-source stream-processing software platform developed by LinkedIn and don
 - written in Scala and Java
 ![image](https://github.com/user-attachments/assets/aaebc422-fdab-448b-b07a-b869bdfe1bd1)
 ![image](https://github.com/user-attachments/assets/e342ab7c-49a4-486e-a49a-727a6c1cd7c5)
-![kafka-internal](https://github.com/user-attachments/assets/473d2e7b-edda-4656-a4fb-1d66d74fca99)
+
+![kafka-internal-produce](https://github.com/user-attachments/assets/24b69ff5-5998-4a0f-910f-fd0ad3b66ae0)
+![kafka-internal-consume](https://github.com/user-attachments/assets/473d2e7b-edda-4656-a4fb-1d66d74fca99)
 
 
 # No animal, please.
