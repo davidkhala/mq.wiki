@@ -16,4 +16,10 @@
 - > The WarpStream team, product, and brand will fold into Confluent.
 
 # [TerraSnap](https://terrasnap.confluent.io/)
-
+A deployment design studio
+- Codegen: Low-Code UX to generate terraform project
+  - Auto validation: solution syntax will be real-time validated like IDE UX
+- Certified blueprint: confluent provide certified deployment solutions including
+  - Cluster Linking w/ Enterprise Clusters
+  - Enterprise Cluster w/ Private Link & Reverse Proxy
+  - Tableflow w/ Snowflake Integration
