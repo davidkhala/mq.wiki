@@ -1,3 +1,5 @@
+[vs-kafka](https://solace.com/vs-kafka/)
+
 # Message type
 ## direct messages
 Characteristics 
