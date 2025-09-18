@@ -1,5 +1,8 @@
 [vs-kafka](https://solace.com/vs-kafka/)
 
+# Community
+[PubSub+ for Developers](https://www.solace.dev/)
+
 # Message type
 ## direct messages
 Characteristics 
