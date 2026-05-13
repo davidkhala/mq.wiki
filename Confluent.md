@@ -10,6 +10,11 @@
 ## Values
 Scalabilities
 - > it can auto-scale from GBs per second all the way down to zero
+- diskless architecture 
+  - eliminates massive inter-availability zone networking costs 
+
+Kora Engine: the re-invented Kafka
+- powers Confluent Cloud
 
 
 # Confluent Connectors
