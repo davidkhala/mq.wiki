@@ -3,6 +3,7 @@
 - Local + Checkpoint State
   - Local to TaskManager: memory, RocksDB
   - Checkpoint: persist local state snapshot to remote HDFS/S3 
+- Written in Java：兼容hadoop
 # Connect
 
 ## Connectors
