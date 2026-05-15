@@ -7,7 +7,7 @@ Data is treated as an unbounded sequence of events.
 
 
 # Vendor
-
-https://www.ververica.com/
-
-[Flink on AWS Kinesis]
+- https://www.ververica.com/
+- [Flink on AWS Kinesis]
+- Confluent
+- Aiven
