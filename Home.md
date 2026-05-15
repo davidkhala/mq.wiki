@@ -2,7 +2,6 @@ Welcome to the MQ wiki!
 
 [Concept: Event Driven](https://github.com/davidkhala/As-Architect/blob/main/concepts/tech/event-driven.md)
 
-Confluent: Log are immutable record
 
 # They are also mq
 - [AWS SQS](https://github.com/davidkhala/aws-collections/wiki/SQS,-SNS,-Kinesis#sqs)
