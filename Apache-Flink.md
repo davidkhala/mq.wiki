@@ -1,4 +1,8 @@
-Data is treated as an unbounded sequence of events.
+> Data is treated as an unbounded sequence of events.
+- share-nothing architecture
+- Local + Checkpoint State
+  - Local to TaskManager: memory, RocksDB
+  - Checkpoint: persist local state snapshot to remote HDFS/S3 
 # Connect
 
 ## Connectors
