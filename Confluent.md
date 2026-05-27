@@ -6,7 +6,9 @@
 
 # Confluent
 - found in September 23, 2014
-- has filed for an IPO on June 1, 2021,
+- has filed for an IPO on June 1, 2021
+- 布局 Apache Flink (2022)
+- 成为 Apache Flink PMC (2024)
 
 ## Values
 Scalabilities
